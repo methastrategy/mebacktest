@@ -88,5 +88,18 @@ npm run preview
 
 ---
 
+## 📁 Project Structure
+
+```text
+mebacktest/
+├── docs/       # Blueprint, checklist, and roadmap
+├── public/     # Static assets
+├── src/        # Application source code
+├── supabase/   # Database migrations and config
+└── tests/      # Vitest unit tests
+```
+
+---
+
 ## 📄 License
-MIT License
+MIT License — see [LICENSE](LICENSE).
